@@ -3,7 +3,7 @@
 
 ---
 
-- 🔭 Currently working on **AI agents, GPU-accelerated physics simulations, Cargo attached to an Active Brownian Particle and RAG pipelines**
+- 🔭 Currently working on **AI agents, GPU-accelerated physics simulations, Cargo attached to an Active Particle and RAG pipelines**
 - 🌱 Deepening my work in **PyTorch internals, transformers, and ML systems design**
 - 🎓 **M.Tech, AI for Sustainability, IIT Kanpur** (2025-2027)
 - 🎓 GATE 2025 AIR **210** (Data Science & AI)
