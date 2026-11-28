@@ -8,7 +8,7 @@
 - 🎓 **M.Tech, AI for Sustainability, IIT Kanpur** (2025-2027)
 - 🎓 GATE 2025 AIR **210** (Data Science & AI)
 - 👨‍🏫 Teaching Assistant for **IDC612: Maths and Computation using Python**
-- 🧭 DPGC Student Representative, representing PG students at KSS
+- 🧭 Former DPGC Student Representative, representing PG students at KSS
 - 📫 Reach me at **karing.iitk@gmail.com**
 - 📄 [**Resume**](https://www.overleaf.com/read/vtmskhnfbktg#622ebb)
 
